@@ -1,162 +1,181 @@
+
 <div align="center">
 
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=saikishorep15"><img src="https://www.gitskins.com/api/readme-reference/hero?username=saikishorep15&theme=neon&role=Frontend%20or%20full-stack%20engineer&location=Davangere%20&v=readme-reference-2" width="100%" alt="SAI KISHORE P profile banner" /></a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:14191D,50:DF600B,100:14191D&height=220&section=header&text=SAI%20KISHORE%20P&fontSize=42&fontColor=FFFFFF&animation=fadeIn&desc=AI%20%2F%20ML%20Developer&descAlignY=70"/>
 
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=DF600B&center=true&vCenter=true&width=600&lines=Artificial+Intelligence;Machine+Learning+Developer;LLMs+%7C+Generative+AI+%7C+RAG;Turning+Ideas+Into+Intelligent+Systems"/>
 
-<a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=Orbitron&weight=600&size=26&pause=900&color=7DF9FF&center=true&vCenter=true&width=900&height=66&lines=Frontend%20or%20full-stack%20engineer;Information%20Science%20Student%20(4th%20Year)%20Aspiring%20S%E2%80%A6;Building%20with%20Jupyter%20Notebook%20%C2%B7%20JavaScript%20%C2%B7%20Pyt%E2%80%A6;Always%20coding%20%C2%B7%20learning%20%C2%B7%20shipping%20%F0%9F%9A%80" alt="" /></a>
-
-<br/>
-
-<a href="https://github.com/saikishorep15"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;labelColor=0d1117" alt="GitHub" /></a>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Profile_views-7B5CFF?style=for-the-badge&amp;labelColor=0d1117" alt="Profile views" /> <img src="https://img.shields.io/badge/17_followers-00FFA3?style=for-the-badge&amp;labelColor=0d1117" alt="17 followers" />
+![Profile Views](https://komarev.com/ghpvc/?username=Saikishorep15&color=df600b&style=for-the-badge)
 
 </div>
 
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=saikishorep15&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+---
 
-## ⚡ whoami
+## 📼 SIDE A — DEVELOPER MIXTAPE
 
-```typescript
-const saikishorep15: Developer = {
-  name:      "SAI KISHORE P",
-  role:      "Frontend or full-stack engineer",
-  location:  "Davangere ",
-  currently: "building in public",
-  stack:     ["Jupyter Notebook", "JavaScript", "Python", "TypeScript", "CSS", "HTML"],
-  mantra:    "Make useful things, then make them delightful 🚀",
-};
+```yaml
+Artist: Sai Kishore P
+Album: The AI Engineering Journey
+Education: Information Science & Engineering
+Institute: Jain Institute of Technology
+Location: Karnataka, India
+Genre: Artificial Intelligence & Machine Learning
+Status: Learning, Building & Innovating
 ```
 
-> Information Science Student (4th Year) Aspiring Software Innovator
-> 
-> **Collaborations welcome when they are meaningful 🤝**
+### 🟢 NOW PLAYING
 
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=saikishorep15&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+> Building intelligent systems that transform real-world problems into meaningful technological solutions.
 
-## ⚔️ Tech Arsenal
+- 🧠 Exploring Artificial Intelligence and Machine Learning.
+- 🤖 Learning Large Language Models and Generative AI.
+- 🔬 Interested in AI-powered healthcare systems.
+- 💻 Developing intelligent software applications.
+- 🚀 Passionate about research, innovation and automation.
+
+---
+
+## 🎵 SIDE B — PROJECT TRACKLIST
+
+| Track | Project | Genre |
+|:---:|:---|:---|
+| 01 | [Ryvox Email Agent](https://github.com/Saikishorep15/ryvox-email-agent) | AI Automation |
+| 02 | [Tiny LLM PyTorch](https://github.com/Saikishorep15/tiny-llm-pytorch) | Large Language Models |
+| 03 | BioNexa HealthAI | Healthcare AI |
+| 04 | [Tomato Leaf Disease Dataset](https://github.com/Saikishorep15?tab=repositories&q=tomato) | Computer Vision |
+| 05 | [Dataset Practice](https://github.com/Saikishorep15/dataset-practice) | Data Science |
+| 06 | [Modern Login Page](https://github.com/Saikishorep15?tab=repositories&q=modern-login) | Web Development |
+| 07 | [MongoDB Node Backend](https://github.com/Saikishorep15/mongodb-node-backend) | Backend Development |
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=jupyter%2Cjavascript%2Cpython%2Ctypescript%2Ccss%2Chtml%2Cjava%2Cdocker&perline=8&theme=dark" alt="Tech stack" />
-
-<br/><br/>
-
-**🧠 AI / ML &nbsp;·&nbsp; ⚙️ Automation**
-
-<img src="https://img.shields.io/badge/Jupyter_Notebook-DA5B0B?style=for-the-badge&amp;labelColor=0d1117" alt="Jupyter Notebook" /> <img src="https://img.shields.io/badge/JavaScript-f1e05a?style=for-the-badge&amp;labelColor=0d1117" alt="JavaScript" /> <img src="https://img.shields.io/badge/Python-3572A5?style=for-the-badge&amp;labelColor=0d1117" alt="Python" /> <img src="https://img.shields.io/badge/TypeScript-3178c6?style=for-the-badge&amp;labelColor=0d1117" alt="TypeScript" /> <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&amp;labelColor=0d1117" alt="CSS" /> <img src="https://img.shields.io/badge/HTML-e34c26?style=for-the-badge&amp;labelColor=0d1117" alt="HTML" /> <img src="https://img.shields.io/badge/Java-b07219?style=for-the-badge&amp;labelColor=0d1117" alt="Java" /> <img src="https://img.shields.io/badge/Dockerfile-384d54?style=for-the-badge&amp;labelColor=0d1117" alt="Dockerfile" />
+[![Explore All Projects](https://img.shields.io/badge/EXPLORE_ALL_TRACKS-DF600B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Saikishorep15?tab=repositories)
 
 </div>
 
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=saikishorep15&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+---
 
-## 🌌 Featured Projects
+## 🎚️ GENRES — TECHNICAL SKILLS
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### Artificial Intelligence & Machine Learning
 
-**PDF-RAG-AI**
+![Python](https://img.shields.io/badge/Python-14191D?style=for-the-badge&logo=python&logoColor=DF600B)
+![PyTorch](https://img.shields.io/badge/PyTorch-14191D?style=for-the-badge&logo=pytorch&logoColor=DF600B)
+![Pandas](https://img.shields.io/badge/Pandas-14191D?style=for-the-badge&logo=pandas&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-14191D?style=for-the-badge&logo=jupyter&logoColor=DF600B)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-DF600B?style=for-the-badge)
+![LLM](https://img.shields.io/badge/Large_Language_Models-14191D?style=for-the-badge)
+![Generative AI](https://img.shields.io/badge/Generative_AI-DF600B?style=for-the-badge)
 
-AI-powered PDF Question Answering Assistant using RAG, LangChain, ChromaDB, Hugging Face Embeddings, Google Gemini, and Streamlit.
+### Software & Web Development
 
-`Python` · `0 stars`
+![JavaScript](https://img.shields.io/badge/JavaScript-14191D?style=for-the-badge&logo=javascript)
+![TypeScript](https://img.shields.io/badge/TypeScript-14191D?style=for-the-badge&logo=typescript)
+![HTML5](https://img.shields.io/badge/HTML5-14191D?style=for-the-badge&logo=html5)
+![CSS3](https://img.shields.io/badge/CSS3-14191D?style=for-the-badge&logo=css3)
+![FastAPI](https://img.shields.io/badge/FastAPI-14191D?style=for-the-badge&logo=fastapi)
+![NodeJS](https://img.shields.io/badge/Node.js-14191D?style=for-the-badge&logo=nodedotjs)
+![MongoDB](https://img.shields.io/badge/MongoDB-14191D?style=for-the-badge&logo=mongodb)
 
-<a href="https://github.com/Saikishorep15/PDF-RAG-AI"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
+### Development Tools
 
-</td>
-<td width="50%" valign="top">
+![Git](https://img.shields.io/badge/Git-14191D?style=for-the-badge&logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-14191D?style=for-the-badge&logo=github)
+![VS Code](https://img.shields.io/badge/VS_Code-14191D?style=for-the-badge)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-14191D?style=for-the-badge&logo=githubcopilot)
 
-**nango**
+---
 
-Build product integrations with AI.
-
-`TypeScript` · `1 stars`
-
-<a href="https://github.com/Saikishorep15/nango"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**mloda-plugin-template**
-
-Template repository for plugin creation for mloda.ai 
-
-`Python` · `1 stars`
-
-<a href="https://github.com/mloda-ai/mloda-plugin-template"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
-
-</td>
-<td width="50%" valign="top">
-
-**handwritten-digit-recognizer-cnn**
-
-Handwritten Digit Recognizer using CNN | CodeC Technologies Internship Task 1 | Streamlit Web App
-
-`Python` · `0 stars`
-
-<a href="https://github.com/Saikishorep15/handwritten-digit-recognizer-cnn"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
-
-</td>
-</tr>
-</table>
-
-<details>
-<summary><b>More work samples</b> &nbsp;<i>(click to expand)</i></summary>
-
-<br/>
-
-- **sentiment-analysis** — Sentiment Analysis using NLP | CodeC Technologies Internship Task 2 · <a href="https://github.com/Saikishorep15/sentiment-analysis"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
-- **Hand-Gesture-Recognition-System** — Featured work · <a href="https://github.com/Saikishorep15/Hand-Gesture-Recognition-System"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
-
-</details>
-
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=saikishorep15&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
-
-## 📊 GitHub Stats
+## 📊 EQUALIZER — GITHUB ANALYTICS
 
 <div align="center">
 
-<img src="https://www.gitskins.com/api/section/stats?username=saikishorep15&theme=neon&v=neon-circuit-stats-1" width="100%" alt="GitHub stats" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Saikishorep15&show_icons=true&hide_border=true&bg_color=14191D&title_color=DF600B&icon_color=DF600B&text_color=F1E8D5&include_all_commits=true"/>
 
-<br/>
-
-<img src="https://www.gitskins.com/api/section/heatmap?username=saikishorep15&theme=neon&style=aura" width="100%" alt="Contribution activity" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Saikishorep15&layout=compact&hide_border=true&bg_color=14191D&title_color=DF600B&text_color=F1E8D5"/>
 
 </div>
 
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=saikishorep15&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+<div align="center">
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=saikishorep15&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F179952686%3Fu%3Dc15653c03746f47414acbc14095f86500b7dea72%26v%3D4" alt="saikishorep15 heatmap visual" />
-</p>
+<img width="95%" src="https://streak-stats.demolab.com?user=Saikishorep15&hide_border=true&background=14191D&ring=DF600B&fire=DF600B&currStreakLabel=DF600B&sideLabels=F1E8D5&dates=AAAAAA&currStreakNum=F1E8D5&sideNums=F1E8D5"/>
 
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=saikishorep15&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+</div>
 
-## 🏆 Beyond the Code
+---
 
-* 🧠 **Profile signal:** 634 contributions in the last year
-* 🚀 **Builder energy:** 50 public repositories
-* ⭐ **Community signal:** 80 stars across featured work
-* 🗣️ **Open to:** interesting collaborations and useful products
-
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=saikishorep15&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+## 📈 SOUNDWAVE — CONTRIBUTION ACTIVITY
 
 <div align="center">
 
-## 🤝 Let's Build Something Meaningful
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Saikishorep15&bg_color=14191D&color=F1E8D5&line=DF600B&point=FFFFFF&area=true&area_color=DF600B&hide_border=true"/>
 
-I build useful software and enjoy turning ambitious ideas into working products.
+</div>
 
-<a href="https://github.com/saikishorep15"><img src="https://img.shields.io/badge/Start_a_conversation-7B5CFF?style=for-the-badge&amp;labelColor=0d1117" alt="Start a conversation" /></a>
+---
 
-<br/><br/>
+## 💿 CURRENTLY IN THE STUDIO
 
-***⭐ From [SAI KISHORE P](https://github.com/saikishorep15) · built with code, AI & a little chaos 😈***
+```python
+class Developer:
+    def __init__(self):
+        self.name = "Sai Kishore P"
+        self.role = "Aspiring AI/ML Engineer"
+        self.interests = [
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Deep Learning",
+            "Large Language Models",
+            "Generative AI",
+            "Computer Vision"
+        ]
+
+    def mission(self):
+        return "Learn. Build. Innovate."
+
+    def current_focus(self):
+        return "Building intelligent AI applications"
+
+
+developer = Developer()
+print(developer.mission())
+```
+
+---
+
+## 🎯 NEXT RELEASES
+
+- [ ] Build a language model from scratch.
+- [ ] Explore advanced deep learning architectures.
+- [ ] Develop intelligent AI agents.
+- [ ] Build real-world AI-powered applications.
+- [ ] Contribute to open-source AI projects.
+- [ ] Expand my AI research and engineering skills.
+
+---
+
+## 🌐 CONNECT — SOCIAL FREQUENCIES
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-DF600B?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saikishore-p-7a026331a)
+
+[![GitHub](https://img.shields.io/badge/GitHub-14191D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Saikishorep15)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-DF600B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://saikishorep15.github.io)
+
+</div>
+
+---
+
+<div align="center">
+
+### 📼 END OF SIDE B
+
+**CODE • LEARN • BUILD • INNOVATE**
+
+*Every line of code is a step toward something extraordinary.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:14191D,50:DF600B,100:14191D&height=120&section=footer"/>
 
 </div>
