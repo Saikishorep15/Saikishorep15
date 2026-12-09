@@ -7,19 +7,26 @@
 - 💡 <em>✏️ A sentence about you and what you do.</em>
 
 
-<a href="https://github.com/Saikishorep15/PDF-RAG-AI"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=saikishorep15&i=0&r=PDF-RAG-AI&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=saikishorep15&i=0&r=PDF-RAG-AI&mode=dark&v=2026-11-11" width="49%" alt="PDF-RAG-AI: AI-powered PDF Question Answering Assistant using RAG, LangChain, ChromaDB, Hugging Face Embeddings, Google Gemini, and Streamlit." /></picture></a> <a href="https://github.com/Saikishorep15/nango"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=saikishorep15&i=1&r=nango&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=saikishorep15&i=1&r=nango&mode=dark&v=2026-11-11" width="49%" alt="nango: Build product integrations with AI." /></picture></a>
-<a href="https://github.com/mloda-ai/mloda-plugin-template"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=saikishorep15&i=2&r=mloda-plugin-template&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=saikishorep15&i=2&r=mloda-plugin-template&mode=dark&v=2026-11-11" width="49%" alt="mloda-plugin-template: Template repository for plugin creation for mloda.ai " /></picture></a> <a href="https://github.com/Saikishorep15/handwritten-digit-recognizer-cnn"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=saikishorep15&i=3&r=handwritten-digit-recognizer-cnn&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=saikishorep15&i=3&r=handwritten-digit-recognizer-cnn&mode=dark&v=2026-11-11" width="49%" alt="handwritten-digit-recognizer-cnn: Handwritten Digit Recognizer using CNN | CodeC Technologies Internship Task 1 | Streamlit Web App" /></picture></a>
+<h3>AI ENGINEER • GENERATIVE AI • MACHINE LEARNING • LLMs</h3>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=saikishorep15&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/metro-stack?username=saikishorep15&mode=dark&v=2026-11-11" width="100%" alt="Languages: Jupyter Notebook, JavaScript, Python, TypeScript, CSS, HTML" />
-</picture>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=00FF66&center=true&vCenter=true&width=750&lines=AI+Engineer+in+Progress;Building+Intelligent+Systems;Generative+AI+%7C+LLMs+%7C+RAG;Machine+Learning+%7C+Deep+Learning;AI+Agents+%7C+Production+AI;Turning+Ideas+into+AI+Applications" />
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=saikishorep15&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/metro-log?username=saikishorep15&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
-</picture>
+</div>
 
-<a href="https://github.com/saikishorep15">GitHub</a>
+---
 
-<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
+# 👨‍💻 About Me
+# 👨‍💻 About Me 
+
+Hi, I'm **SaiKishore P** — an Information Science student passionate about **Artificial Intelligence and Machine Learning**.
+
+I enjoy building practical AI applications and exploring how intelligent systems can solve real-world problems.
+
+- 🤖 Focused on **AI / ML Engineering**
+- 🧠 Learning **Generative AI and Large Language Models**
+- 🔎 Exploring **RAG, Vector Databases and AI Agents**
+- ⚡ Building AI applications with **Python and FastAPI**
+- 🚀 Interested in **production-ready AI systems**
+- 💡 Passionate about turning ideas into working software
+
+---
