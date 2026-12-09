@@ -1,181 +1,65 @@
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm SAI KISHORE P</h1>
+
+
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+
+## 📌 About Me
+- 💡 <em>✏️ A sentence about you and what you do.</em>
+
+
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=saikishorep15&theme=github-dark&mode=dark" alt="saikishorep15's GitHub Stats" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=saikishorep15&theme=nightowl&hide_border=true&cache_seconds=86400" alt="saikishorep15's GitHub Streak" width="49%" />
+</p>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=saikishorep15&theme=github-dark&mode=dark" alt="Top Languages" />
+</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=saikishorep15&theme=github-dark&mode=dark" alt="SAI KISHORE P's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=saikishorep15&theme=github-dark&mode=dark" alt="saikishorep15's Activity Graph" />
+</p>
+
+
+
+
+## 🛠️ Languages & Tools
+
+> ## Programming Languages
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
+
+
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=saikishorep15&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=saikishorep15&theme=github-dark&mode=dark" />
+  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=saikishorep15&theme=github-dark&mode=dark" />
+</picture>
+
+
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:14191D,50:DF600B,100:14191D&height=220&section=header&text=SAI%20KISHORE%20P&fontSize=42&fontColor=FFFFFF&animation=fadeIn&desc=AI%20%2F%20ML%20Developer&descAlignY=70"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=DF600B&center=true&vCenter=true&width=600&lines=Artificial+Intelligence;Machine+Learning+Developer;LLMs+%7C+Generative+AI+%7C+RAG;Turning+Ideas+Into+Intelligent+Systems"/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=Saikishorep15&color=df600b&style=for-the-badge)
-
+  <!---->
 </div>
 
----
-
-## 📼 SIDE A — DEVELOPER MIXTAPE
-
-```yaml
-Artist: Sai Kishore P
-Album: The AI Engineering Journey
-Education: Information Science & Engineering
-Institute: Jain Institute of Technology
-Location: Karnataka, India
-Genre: Artificial Intelligence & Machine Learning
-Status: Learning, Building & Innovating
-```
-
-### 🟢 NOW PLAYING
-
-> Building intelligent systems that transform real-world problems into meaningful technological solutions.
-
-- 🧠 Exploring Artificial Intelligence and Machine Learning.
-- 🤖 Learning Large Language Models and Generative AI.
-- 🔬 Interested in AI-powered healthcare systems.
-- 💻 Developing intelligent software applications.
-- 🚀 Passionate about research, innovation and automation.
-
----
-
-## 🎵 SIDE B — PROJECT TRACKLIST
-
-| Track | Project | Genre |
-|:---:|:---|:---|
-| 01 | [Ryvox Email Agent](https://github.com/Saikishorep15/ryvox-email-agent) | AI Automation |
-| 02 | [Tiny LLM PyTorch](https://github.com/Saikishorep15/tiny-llm-pytorch) | Large Language Models |
-| 03 | BioNexa HealthAI | Healthcare AI |
-| 04 | [Tomato Leaf Disease Dataset](https://github.com/Saikishorep15?tab=repositories&q=tomato) | Computer Vision |
-| 05 | [Dataset Practice](https://github.com/Saikishorep15/dataset-practice) | Data Science |
-| 06 | [Modern Login Page](https://github.com/Saikishorep15?tab=repositories&q=modern-login) | Web Development |
-| 07 | [MongoDB Node Backend](https://github.com/Saikishorep15/mongodb-node-backend) | Backend Development |
-
-<div align="center">
-
-[![Explore All Projects](https://img.shields.io/badge/EXPLORE_ALL_TRACKS-DF600B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Saikishorep15?tab=repositories)
-
-</div>
-
----
-
-## 🎚️ GENRES — TECHNICAL SKILLS
-
-### Artificial Intelligence & Machine Learning
-
-![Python](https://img.shields.io/badge/Python-14191D?style=for-the-badge&logo=python&logoColor=DF600B)
-![PyTorch](https://img.shields.io/badge/PyTorch-14191D?style=for-the-badge&logo=pytorch&logoColor=DF600B)
-![Pandas](https://img.shields.io/badge/Pandas-14191D?style=for-the-badge&logo=pandas&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-14191D?style=for-the-badge&logo=jupyter&logoColor=DF600B)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-DF600B?style=for-the-badge)
-![LLM](https://img.shields.io/badge/Large_Language_Models-14191D?style=for-the-badge)
-![Generative AI](https://img.shields.io/badge/Generative_AI-DF600B?style=for-the-badge)
-
-### Software & Web Development
-
-![JavaScript](https://img.shields.io/badge/JavaScript-14191D?style=for-the-badge&logo=javascript)
-![TypeScript](https://img.shields.io/badge/TypeScript-14191D?style=for-the-badge&logo=typescript)
-![HTML5](https://img.shields.io/badge/HTML5-14191D?style=for-the-badge&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS3-14191D?style=for-the-badge&logo=css3)
-![FastAPI](https://img.shields.io/badge/FastAPI-14191D?style=for-the-badge&logo=fastapi)
-![NodeJS](https://img.shields.io/badge/Node.js-14191D?style=for-the-badge&logo=nodedotjs)
-![MongoDB](https://img.shields.io/badge/MongoDB-14191D?style=for-the-badge&logo=mongodb)
-
-### Development Tools
-
-![Git](https://img.shields.io/badge/Git-14191D?style=for-the-badge&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-14191D?style=for-the-badge&logo=github)
-![VS Code](https://img.shields.io/badge/VS_Code-14191D?style=for-the-badge)
-![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-14191D?style=for-the-badge&logo=githubcopilot)
-
----
-
-## 📊 EQUALIZER — GITHUB ANALYTICS
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Saikishorep15&show_icons=true&hide_border=true&bg_color=14191D&title_color=DF600B&icon_color=DF600B&text_color=F1E8D5&include_all_commits=true"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Saikishorep15&layout=compact&hide_border=true&bg_color=14191D&title_color=DF600B&text_color=F1E8D5"/>
-
-</div>
-
-<div align="center">
-
-<img width="95%" src="https://streak-stats.demolab.com?user=Saikishorep15&hide_border=true&background=14191D&ring=DF600B&fire=DF600B&currStreakLabel=DF600B&sideLabels=F1E8D5&dates=AAAAAA&currStreakNum=F1E8D5&sideNums=F1E8D5"/>
-
-</div>
-
----
-
-## 📈 SOUNDWAVE — CONTRIBUTION ACTIVITY
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Saikishorep15&bg_color=14191D&color=F1E8D5&line=DF600B&point=FFFFFF&area=true&area_color=DF600B&hide_border=true"/>
-
-</div>
-
----
-
-## 💿 CURRENTLY IN THE STUDIO
-
-```python
-class Developer:
-    def __init__(self):
-        self.name = "Sai Kishore P"
-        self.role = "Aspiring AI/ML Engineer"
-        self.interests = [
-            "Artificial Intelligence",
-            "Machine Learning",
-            "Deep Learning",
-            "Large Language Models",
-            "Generative AI",
-            "Computer Vision"
-        ]
-
-    def mission(self):
-        return "Learn. Build. Innovate."
-
-    def current_focus(self):
-        return "Building intelligent AI applications"
-
-
-developer = Developer()
-print(developer.mission())
-```
-
----
-
-## 🎯 NEXT RELEASES
-
-- [ ] Build a language model from scratch.
-- [ ] Explore advanced deep learning architectures.
-- [ ] Develop intelligent AI agents.
-- [ ] Build real-world AI-powered applications.
-- [ ] Contribute to open-source AI projects.
-- [ ] Expand my AI research and engineering skills.
-
----
-
-## 🌐 CONNECT — SOCIAL FREQUENCIES
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-DF600B?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saikishore-p-7a026331a)
-
-[![GitHub](https://img.shields.io/badge/GitHub-14191D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Saikishorep15)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-DF600B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://saikishorep15.github.io)
-
-</div>
-
----
-
-<div align="center">
-
-### 📼 END OF SIDE B
-
-**CODE • LEARN • BUILD • INNOVATE**
-
-*Every line of code is a step toward something extraordinary.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:14191D,50:DF600B,100:14191D&height=120&section=footer"/>
-
-</div>
+<p align="center"><sub>SAI KISHORE P · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
