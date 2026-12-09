@@ -3,30 +3,58 @@
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
+<!-- FUTURISTIC AI ENGINEER PROFILE -->
 
+<div align="center">
+
+<h1>⚡ SAI KISHORE P</h1>
 
 <h3>AI ENGINEER • GENERATIVE AI • MACHINE LEARNING • LLMs</h3>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=00FF66&center=true&vCenter=true&width=750&lines=AI+Engineer+in+Progress;Building+Intelligent+Systems;Generative+AI+%7C+LLMs+%7C+RAG;Machine+Learning+%7C+Deep+Learning;AI+Agents+%7C+Production+AI;Turning+Ideas+into+AI+Applications" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=2500&pause=700&color=00F7FF&center=true&vCenter=true&width=850&lines=AI+Engineer+in+Progress+%F0%9F%A4%96;Building+Intelligent+Systems+%F0%9F%A7%A0;Generative+AI+%7C+LLMs+%7C+RAG;Machine+Learning+%7C+Deep+Learning;AI+Agents+%7C+Autonomous+Systems;Turning+Ideas+Into+Intelligent+Solutions" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/FOCUS-ARTIFICIAL_INTELLIGENCE-00F7FF?style=for-the-badge&labelColor=050816"/>
+<img src="https://img.shields.io/badge/BUILDING-NEXT_GEN_AI-00FF88?style=for-the-badge&labelColor=050816"/>
 
 </div>
 
 ---
 
-# 👨‍💻 About Me
-# 👨‍💻 About Me 
+## 👨‍💻 ABOUT ME // SYSTEM PROFILE
 
-Hi, I'm **SaiKishore P** — an Information Science student passionate about **Artificial Intelligence and Machine Learning**.
+```yaml
+Name: SaiKishore P
+Role: Aspiring AI Engineer
+Education: Information Science & Engineering
+Primary_Focus:
+  - Artificial Intelligence
+  - Generative AI & LLMs
+  - Machine Learning & Deep Learning
+  - Retrieval Augmented Generation (RAG)
+  - AI Agents & Intelligent Systems
 
-I enjoy building practical AI applications and exploring how intelligent systems can solve real-world problems.
+Mission: Build intelligent solutions for real-world problems.
+```
 
-- 🤖 Focused on **AI / ML Engineering**
-- 🧠 Learning **Generative AI and Large Language Models**
-- 🔎 Exploring **RAG, Vector Databases and AI Agents**
-- ⚡ Building AI applications with **Python and FastAPI**
-- 🚀 Interested in **production-ready AI systems**
-- 💡 Passionate about turning ideas into working software
+- 🤖 Engineering intelligent AI applications.
+- 🧠 Exploring LLMs, RAG and Agentic AI.
+- ⚡ Developing AI-powered applications using Python and FastAPI.
+- 🔬 Experimenting with machine learning and deep learning models.
+- 🚀 Working towards building scalable, production-ready AI systems.
+
+## ⚙️ CURRENTLY EXPLORING
+
+`GENERATIVE AI` • `LLMs` • `RAG` • `VECTOR DATABASES` • `AI AGENTS` • `MLOps`
 
 ---
+
+<div align="center">
+
+### ◈ THINK. BUILD. INNOVATE. ◈
+
+<sub>INITIALIZING THE FUTURE OF INTELLIGENCE...</sub>
+
+</div>
+
