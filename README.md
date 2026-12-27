@@ -1,5 +1,3 @@
-<h1 align="center"><img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"></h1>
-
 <h1 align="center">
   ⚡ Hey, I'm SaiKishore P ⚡
 </h1>
