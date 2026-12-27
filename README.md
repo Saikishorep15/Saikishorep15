@@ -4,19 +4,7 @@
   ⚡ Hey, I'm SaiKishore P ⚡
 </h1>
 
-<h2 align="center">
-  Full-Stack Developer • AI Explorer • Professional Overthinker
-</h2>
 
-<h3 align="center">
-  🌙 I turn midnight ideas into working products.
-  <br><br>
-  Sometimes my code thinks.
-  <br>
-  Sometimes it talks back. 👀
-</h3>
-
----
 
 <h1 align="center">
   ✨ Somewhere between <code>git init</code>
