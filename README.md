@@ -13,7 +13,6 @@
 
 <div align="center">
 
-<h1>⚡ SAI KISHORE P</h1>
 
 <h3>「 AI ENGINEER • GENERATIVE AI • ML • LLMs 」</h3>
 
