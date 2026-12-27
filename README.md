@@ -1,7 +1,4 @@
 <h1 align="center">
-  ⚡ Hey, I'm SaiKishore P ⚡
-</h1>
-<h1 align="center">
   ✨ Somewhere between <code>git init</code>
   <br>
   and “Bro, try this.” 🚀
@@ -18,9 +15,9 @@
 <!-- FUTURISTIC AI ENGINEER PROFILE -->
 
 <div align="center">
-
-
-<h3>「 AI ENGINEER • GENERATIVE AI • ML • LLMs 」</h3>
+<h1 align="center">
+  ⚡ Hey, I'm SaiKishore P ⚡
+</h1>
 
 
 
