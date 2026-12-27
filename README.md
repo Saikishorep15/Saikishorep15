@@ -1,8 +1,6 @@
 <h1 align="center">
   ⚡ Hey, I'm SaiKishore P ⚡
 </h1>
-<img width="1200" height="364" alt="image" src="https://github.com/user-attachments/assets/40645118-1fa0-4e1e-9d4d-6273fb47c4fe" />
-
 <h1 align="center">
   ✨ Somewhere between <code>git init</code>
   <br>
